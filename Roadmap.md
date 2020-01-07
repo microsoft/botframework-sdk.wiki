@@ -29,11 +29,11 @@ Any feedback on our roadmap can be opened as an issue in this repository.
 
 ## Principles
 
-- Meet developers where they are, providing a natural and welcoming experience that is a native experience to the respective audience.
-- Making simple tasks easy and difficult tasks possible, streamlining the routine task of building bots, providing smart defaults and easy to use tools, while providing open source flexibility for developers to customize as they see fit. 
-- Help developer be successful using Microsoft AI, providing tools and streamline experience for using Azure Cognitive Services.
-- Maintain strict compatibility. This means never taking breaking changes (compile time or runtime). This includes areas such as serialized data stored via storage providers. 
-- Provide developer / customer support across the bot ecosystem, by engaging with our development community via GitHub, StackOverflow, and Azure Support.
+- **Meet developers where they are**, providing a natural and welcoming experience that is a native experience to the respective audience.
+- **Making simple tasks easy and difficult tasks possible**, streamlining the routine task of building bots, providing smart defaults and easy to use tools, while providing open source flexibility for developers to customize as they see fit. 
+- **Help developer be successful using Microsoft AI**, providing tools and streamline experience for using Azure Cognitive Services.
+- **Maintain strict compatibility.** This means never taking breaking changes (compile time or runtime). This includes areas such as serialized data stored via storage providers. 
+- **Provide developer / customer support across the bot ecosystem**, by engaging with our development community via GitHub, StackOverflow, and Azure Support.
 
 ## SDK
 
