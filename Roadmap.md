@@ -1,3 +1,5 @@
+🚨 This is still a work in progress. We're still adding items and may remove some. While this message is here, don't take any dependencies on this list.
+
 # Bot Framework roadmap 2020 (Q1 & Q2)
 
 We use our roadmap to help stay on course with our high level goals. It also helps our community stay in touch with what we are and are not going to focus on, so they can plan accordingly and provide feedback.
@@ -37,9 +39,38 @@ Any feedback on our roadmap can be opened as an issue in this repository.
 
 ## SDK
 
-`tbd`
+> SDK topics are broken down into feature areas and language specific investments. You can expect anything under the feature areas to apply to all GA languages unless otherwise mentioned.
 
-## CLI
+### Adaptive
+
+Adaptive has come a long way and we're now looking to bring it out of preview.
+
+- No more breaking changes + test coverage
+- Monitoring improvements
+- Enable composition
+
+### Skills
+
+Skills GA'd in 4.7 last year. This year, we'll be cleaning up some of scenarios that got scoped out of GA.
+
+- Auth improvements
+- 🚨`tbd`
+
+### Generated Dialogs
+
+🚨`tbd`
+
+### .NET
+
+### JS
+
+### Python
+
+### Java (preview)
+
+ - Gather more user feedback on the experience/demand
+
+## CLI & tooling
 
 `tbd`
 
